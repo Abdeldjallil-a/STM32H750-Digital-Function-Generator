@@ -1,0 +1,30 @@
+# STM32CubeIDE / Eclipse generated build folders
+Debug/
+Release/
+.metadata/
+
+# Compiler intermediate and debug outputs
+*.o
+*.d
+*.su
+*.cyclo
+*.gcno
+*.gcda
+*.map
+*.list
+
+# Generated binaries (keep source and project configuration)
+*.elf
+*.hex
+*.bin
+
+# OS/editor noise
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keep STM32CubeIDE project metadata (.project, .cproject, .settings),
+# CubeMX configuration (.ioc), and source/configuration files in version control.
