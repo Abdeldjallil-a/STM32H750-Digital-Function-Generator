@@ -381,12 +381,3 @@ generated. As a solution we can replace the internal DAC with an external DAC wi
 - **Additional:** Implement the system on a custom PCB.
 
 
-## License
-
-[Specify the license under which you are releasing your original project code.]
-
-See the [LICENSE](LICENSE) file for the full license terms.
-
-Third-party components, including STM32 HAL and CMSIS, remain subject to their respective licenses and copyright notices.
-
-
